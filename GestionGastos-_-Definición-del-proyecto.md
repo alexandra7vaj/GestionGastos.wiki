@@ -1,0 +1,3 @@
+Welcome to the Expenses_Control wiki!
+
+El programa está pensado para gestionar gastos que ha tenido el usuario durante: semana, etc...
